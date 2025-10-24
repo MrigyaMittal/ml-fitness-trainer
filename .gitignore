@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Data and Model Files
+*.pkl
+*.csv
+*.png
+
+# OS-specific
+.DS_Store
